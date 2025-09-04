@@ -1,0 +1,14 @@
+{
+  "name": "affordmed-assessment",
+  "private": true,
+  "workspaces": [
+    "LoggingMiddleware",
+    "FrontendSubmission"
+  ],
+  "scripts": {
+    "dev": "npm -w FrontendSubmission run dev",
+    "build": "npm -w FrontendSubmission run build",
+    "preview": "npm -w FrontendSubmission run preview",
+    "lint": "npm -w FrontendSubmission run lint"
+  }
+}
